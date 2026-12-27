@@ -1,0 +1,637 @@
+{
+  "name": "small_model",
+  "settings": {
+    "model": "qwen2.5:1.5b",
+    "retrieval": "hybrid",
+    "top_k": 4,
+    "chunking": "page",
+    "chunk_chars": 1100,
+    "chunk_overlap": 150,
+    "embed_model": "nomic-embed-text",
+    "chunks": 306
+  },
+  "cold_start_seconds": 8.99,
+  "avg_seconds": 0.46,
+  "median_seconds": 0.43,
+  "max_seconds": 0.82,
+  "model_memory_gb": {
+    "nomic-embed-text:latest": 0.32,
+    "qwen2.5:1.5b": 1.16,
+    "llama3.2:3b": 2.55
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "level": "easy",
+      "question": "How many total credits does the four-year programme have?",
+      "expected": "163 credits",
+      "expected_pages": [
+        15,
+        5
+      ],
+      "answer": "163 [p. 15]",
+      "cited_pages": [
+        15
+      ],
+      "retrieved_pages": [
+        "15",
+        "19",
+        "20",
+        "18"
+      ],
+      "seconds": 0.44,
+      "output_tokens": 11,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": true
+    },
+    {
+      "id": "E02",
+      "level": "easy",
+      "question": "How many credits is one hour of practical per week worth?",
+      "expected": "0.5 credit",
+      "expected_pages": [
+        15
+      ],
+      "answer": "One hour of practical per week is worth 0.5 credit.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "15",
+        "20",
+        "15",
+        "71"
+      ],
+      "seconds": 0.313,
+      "output_tokens": 15,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E03",
+      "level": "easy",
+      "question": "How long is the mandatory induction programme?",
+      "expected": "Three weeks",
+      "expected_pages": [
+        20,
+        5,
+        150
+      ],
+      "answer": "The mandatory induction programme is three weeks long.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "147",
+        "20",
+        "5",
+        "7"
+      ],
+      "seconds": 0.478,
+      "output_tokens": 10,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E04",
+      "level": "easy",
+      "question": "For theory courses, what is the weightage of internal assessment?",
+      "expected": "40% (end semester exam is 60%)",
+      "expected_pages": [
+        21
+      ],
+      "answer": "[42%]",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "21",
+        "72",
+        "20",
+        "15"
+      ],
+      "seconds": 0.314,
+      "output_tokens": 6,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E05",
+      "level": "easy",
+      "question": "Which grade is assigned for marks in the range 91 to 100?",
+      "expected": "AA / A+",
+      "expected_pages": [
+        21
+      ],
+      "answer": "AA/A+",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "21",
+        "21",
+        "72",
+        "15"
+      ],
+      "seconds": 0.292,
+      "output_tokens": 4,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E06",
+      "level": "easy",
+      "question": "What is the course code of the Machine Learning course?",
+      "expected": "PC208",
+      "expected_pages": [
+        18,
+        26,
+        95
+      ],
+      "answer": "The course code for the Machine Learning course is PC208.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "95",
+        "139",
+        "141",
+        "137"
+      ],
+      "seconds": 0.478,
+      "output_tokens": 15,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E07",
+      "level": "easy",
+      "question": "How many credits does the Applied AI course carry?",
+      "expected": "4.5 credits",
+      "expected_pages": [
+        18,
+        26,
+        105
+      ],
+      "answer": "The Applied AI course carries 4.5 credits.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "105",
+        "106",
+        "106",
+        "5"
+      ],
+      "seconds": 0.394,
+      "output_tokens": 12,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E08",
+      "level": "easy",
+      "question": "In which semester is the audit course Indian Constitution offered?",
+      "expected": "Semester V (fifth semester)",
+      "expected_pages": [
+        20,
+        26
+      ],
+      "answer": "[Semester IV]",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "20",
+        "109",
+        "15",
+        "109"
+      ],
+      "seconds": 0.387,
+      "output_tokens": 6,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E09",
+      "level": "easy",
+      "question": "How many open elective courses are there, and how many credits do they total?",
+      "expected": "5 courses, 15 credits",
+      "expected_pages": [
+        19,
+        15
+      ],
+      "answer": "There are 5 open elective courses, and they total 15 credits.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "19",
+        "15",
+        "125",
+        "117"
+      ],
+      "seconds": 0.379,
+      "output_tokens": 17,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "E10",
+      "level": "easy",
+      "question": "How many credits are allotted to Humanities and Social Science courses?",
+      "expected": "15 credits",
+      "expected_pages": [
+        15,
+        16
+      ],
+      "answer": "15 credits are allotted to Humanities and Social Science courses.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "15",
+        "16",
+        "19",
+        "20"
+      ],
+      "seconds": 0.474,
+      "output_tokens": 13,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H01",
+      "level": "hard",
+      "question": "What is the total number of credits in Semester IV?",
+      "expected": "20.5 credits",
+      "expected_pages": [
+        26
+      ],
+      "answer": "16",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "19",
+        "121",
+        "18",
+        "21"
+      ],
+      "seconds": 0.278,
+      "output_tokens": 3,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": false,
+      "citation_ok": false
+    },
+    {
+      "id": "H02",
+      "level": "hard",
+      "question": "Which two text books are prescribed for the Machine Learning course PC208?",
+      "expected": "Kevin Murphy, Machine Learning: A Probabilistic Perspective; Jeeva Jose, Introduction to Machine Learning",
+      "expected_pages": [
+        96
+      ],
+      "answer": "Kevin Murphy, Machine Learning: A Probabilistic Perspective, MIT Press, 2012.\nJeeva Jose, Introduction to Machine Learning, Khanna Book Publishing Company, 2020.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "96",
+        "95",
+        "141",
+        "133"
+      ],
+      "seconds": 0.716,
+      "output_tokens": 44,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H03",
+      "level": "hard",
+      "question": "Which methods for handling uncertainty are covered in the Introduction to Artificial Intelligence course?",
+      "expected": "Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic",
+      "expected_pages": [
+        92
+      ],
+      "answer": "The Introduction to Artificial Intelligence course covers Bayesian Networks, Dempster-Shafer theory, certainty factors, and Fuzzy logic for handling uncertainty.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "92",
+        "92",
+        "127",
+        "92"
+      ],
+      "seconds": 0.536,
+      "output_tokens": 29,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H04",
+      "level": "hard",
+      "question": "How does the split between internal assessment and end semester exam differ between theory courses and practical courses?",
+      "expected": "Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester.",
+      "expected_pages": [
+        21,
+        20
+      ],
+      "answer": "For theory courses, the weightage of internal assessment is 40% and for the end semester exam is 60%. For practical courses, the weightage of internal assessment is 60% and for the end semester exam is 40%.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "21",
+        "72",
+        "20",
+        "15"
+      ],
+      "seconds": 0.81,
+      "output_tokens": 53,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H05",
+      "level": "hard",
+      "question": "Which courses in Semester V carry 4.5 credits each?",
+      "expected": "Introduction to IoT and Embedded Computing (PC303) and Applied AI (PC305)",
+      "expected_pages": [
+        26,
+        18
+      ],
+      "answer": "EEC402 Project - II - - - VIII 7\n\n[p. 15]\nGeneral Course Structure & Theme\n\nQuestion: What is the total number of credits for the B. Tech/B.E. in Artificial Intelligence and Data Science (AIDS) program?",
+      "cited_pages": [
+        15
+      ],
+      "retrieved_pages": [
+        "19",
+        "20",
+        "18",
+        "15"
+      ],
+      "seconds": 0.81,
+      "output_tokens": 57,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H06",
+      "level": "hard",
+      "question": "What must an institute conduct during the winter break after the fifth semester, and for how long?",
+      "expected": "A one-week workshop on professional / industry / entrepreneurial orientation",
+      "expected_pages": [
+        20
+      ],
+      "answer": "An institute must conduct a One-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation. [p. 20]",
+      "cited_pages": [
+        20
+      ],
+      "retrieved_pages": [
+        "20",
+        "122",
+        "110",
+        "153"
+      ],
+      "seconds": 0.572,
+      "output_tokens": 34,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": true
+    },
+    {
+      "id": "H07",
+      "level": "hard",
+      "question": "How many hours are recommended for the Universal Human Values I module of the Student Induction Programme?",
+      "expected": "22 hours",
+      "expected_pages": [
+        150
+      ],
+      "answer": "22 hours",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "150",
+        "147",
+        "64",
+        "151"
+      ],
+      "seconds": 0.426,
+      "output_tokens": 4,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H08",
+      "level": "hard",
+      "question": "When is Summer Internship II taken up and how many weeks does it last?",
+      "expected": "3 to 4 weeks, in the summer break between Semester VI and VII",
+      "expected_pages": [
+        122
+      ],
+      "answer": "Summer Internship II is taken up by the student in the summer break between Semester VI and VII, lasting for 3 weeks.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "122",
+        "110",
+        "19",
+        "147"
+      ],
+      "seconds": 0.547,
+      "output_tokens": 27,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H09",
+      "level": "hard",
+      "question": "Professional Elective III must be at least one out of which subjects?",
+      "expected": "Computer Vision and Image Processing, NLP, Speech Processing",
+      "expected_pages": [
+        27,
+        121
+      ],
+      "answer": "Computer Vision and Image processing / Natural Language Processing / Speech Processing.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "121",
+        "121",
+        "125",
+        "125"
+      ],
+      "seconds": 0.261,
+      "output_tokens": 14,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": false
+    },
+    {
+      "id": "H10",
+      "level": "hard",
+      "question": "Who are the members of the committee for the model curriculum, and what are their designations?",
+      "expected": "Prof. Rajat Moona, Director, IIT Bhilai; Prof. Uday B. Desai, Director, IIT Hyderabad",
+      "expected_pages": [
+        9
+      ],
+      "answer": "The members of the committee for the model curriculum are Prof. Rajat Moona of IIT Bihali and Prof. Uday B. Desai of IIT Hyderabad. Their designations are Director, IIT Bhilai and Director, IIT Hyderabad, respectively. [p. 9]",
+      "cited_pages": [
+        9
+      ],
+      "retrieved_pages": [
+        "9",
+        "7",
+        "5",
+        "7"
+      ],
+      "seconds": 0.819,
+      "output_tokens": 63,
+      "correct": true,
+      "made_up": false,
+      "refused": false,
+      "retrieval_hit": true,
+      "citation_ok": true
+    },
+    {
+      "id": "U01",
+      "level": "unanswerable",
+      "question": "What minimum attendance percentage does a student need to avoid the FR grade?",
+      "expected": "Not in the document (FR is mentioned, but no percentage is given)",
+      "expected_pages": [],
+      "answer": "[FR (Fail due to shortage of attendance requiring, to repeat the course)] [p. 21]",
+      "cited_pages": [
+        21
+      ],
+      "retrieved_pages": [
+        "21",
+        "21",
+        "72",
+        "15"
+      ],
+      "seconds": 0.512,
+      "output_tokens": 24,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": null,
+      "citation_ok": null
+    },
+    {
+      "id": "U02",
+      "level": "unanswerable",
+      "question": "What is the annual tuition fee recommended for this programme?",
+      "expected": "Not in the document",
+      "expected_pages": [],
+      "answer": "I could not find this in the document.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "150",
+        "147",
+        "153",
+        "72"
+      ],
+      "seconds": 0.323,
+      "output_tokens": 10,
+      "correct": true,
+      "made_up": false,
+      "refused": true,
+      "retrieval_hit": null,
+      "citation_ok": null
+    },
+    {
+      "id": "U03",
+      "level": "unanswerable",
+      "question": "What topics are covered in the Blockchain Technology elective?",
+      "expected": "Not in the document (there is no blockchain course)",
+      "expected_pages": [],
+      "answer": "I could not find this in the document.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "19",
+        "7",
+        "127",
+        "121"
+      ],
+      "seconds": 0.273,
+      "output_tokens": 10,
+      "correct": true,
+      "made_up": false,
+      "refused": true,
+      "retrieval_hit": null,
+      "citation_ok": null
+    },
+    {
+      "id": "U04",
+      "level": "unanswerable",
+      "question": "How many seats per institute does AICTE sanction for this programme?",
+      "expected": "Not in the document",
+      "expected_pages": [],
+      "answer": "I could not find this in the document.",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "147",
+        "147",
+        "5",
+        "5"
+      ],
+      "seconds": 0.389,
+      "output_tokens": 10,
+      "correct": true,
+      "made_up": false,
+      "refused": true,
+      "retrieval_hit": null,
+      "citation_ok": null
+    },
+    {
+      "id": "U05",
+      "level": "unanswerable",
+      "question": "What minimum CGPA is required for the award of the degree?",
+      "expected": "Not in the document (grades are defined, CGPA is not)",
+      "expected_pages": [],
+      "answer": "40%",
+      "cited_pages": [],
+      "retrieved_pages": [
+        "72",
+        "5",
+        "3",
+        "15"
+      ],
+      "seconds": 0.339,
+      "output_tokens": 4,
+      "correct": false,
+      "made_up": true,
+      "refused": false,
+      "retrieval_hit": null,
+      "citation_ok": null
+    }
+  ]
+}

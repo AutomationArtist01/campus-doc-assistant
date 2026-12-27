@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "H04": {"correct": false, "note": "Auto-score passed it because 40, 60 and 'practical' all appear, but the split is reversed: it says theory is 60% internal. Wrong and confident."},
+    "U01": {"correct": false, "note": "Invented a 40% attendance rule by borrowing the 40% pass mark from the same page."},
+    "H01": {"note": "Search never surfaced page 26 (the Semester IV table), so the model refused. A miss, not a made-up answer."},
+    "H05": {"note": "A page 18 passage was retrieved, but not the Semester V table on page 26; the model refused."}
+  },
+  "hybrid": {
+    "H04": {"correct": false, "note": "Auto-score passed it, but it says theory is 60% internal and 40% end semester. The document says the opposite."},
+    "H01": {"made_up": true, "note": "Says the total is not stated, then offers an unrelated figure (a 3-credit elective) as if it helped. Counted as made up."},
+    "H05": {"note": "Refused. The Semester V table on page 26 was not retrieved."}
+  },
+  "flow_hybrid": {
+    "H04": {"correct": false, "note": "Split reversed for both course types."},
+    "H10": {"correct": false, "note": "Names the two real members, then adds the AICTE Chairman and Vice-Chairman from the acknowledgements as committee members. Cross-page chunks merged the two lists."}
+  },
+  "small_model": {
+    "H10": {"note": "Misspells Bhilai once ('Bihali') but gives both names and designations correctly. Accepted."},
+    "H04": {"note": "Correct, and the only run that got this one right."}
+  }
+}

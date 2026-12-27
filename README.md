@@ -160,5 +160,3 @@ Temperature is 0 and the seed is fixed, so answers repeat on the same machine. T
 - Models: Llama 3.2 3B (Llama 3.2 Community License), nomic-embed-text (Apache 2.0), Qwen 2.5 1.5B (Apache 2.0), all run locally through Ollama.
 - Python libraries: pypdf, numpy. Nothing else.
 - AI tools used while building: see [ONE_PAGE_NOTE.md](ONE_PAGE_NOTE.md).
-# campus-doc-assistant
-# campus-doc-assistant

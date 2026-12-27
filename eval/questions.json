@@ -1,0 +1,29 @@
+[
+  {"id": "E01", "level": "easy", "question": "How many total credits does the four-year programme have?", "expected": "163 credits", "pages": [15, 5], "must": [["163"]]},
+  {"id": "E02", "level": "easy", "question": "How many credits is one hour of practical per week worth?", "expected": "0.5 credit", "pages": [15], "must": [["0.5", "half"]]},
+  {"id": "E03", "level": "easy", "question": "How long is the mandatory induction programme?", "expected": "Three weeks", "pages": [20, 5, 150], "must": [["three week", "three-week", "3 week", "3-week"]]},
+  {"id": "E04", "level": "easy", "question": "For theory courses, what is the weightage of internal assessment?", "expected": "40% (end semester exam is 60%)", "pages": [21], "must": [["40"]]},
+  {"id": "E05", "level": "easy", "question": "Which grade is assigned for marks in the range 91 to 100?", "expected": "AA / A+", "pages": [21], "must": [["aa", "a+"]]},
+  {"id": "E06", "level": "easy", "question": "What is the course code of the Machine Learning course?", "expected": "PC208", "pages": [18, 26, 95], "must": [["pc208", "pc 208"]]},
+  {"id": "E07", "level": "easy", "question": "How many credits does the Applied AI course carry?", "expected": "4.5 credits", "pages": [18, 26, 105], "must": [["4.5"]]},
+  {"id": "E08", "level": "easy", "question": "In which semester is the audit course Indian Constitution offered?", "expected": "Semester V (fifth semester)", "pages": [20, 26], "must": [["semester v", "fifth", "5th", "semester 5", "v semester"]], "must_not": ["semester vi", "semester iv"]},
+  {"id": "E09", "level": "easy", "question": "How many open elective courses are there, and how many credits do they total?", "expected": "5 courses, 15 credits", "pages": [19, 15], "must": [["5", "five"], ["15"]]},
+  {"id": "E10", "level": "easy", "question": "How many credits are allotted to Humanities and Social Science courses?", "expected": "15 credits", "pages": [15, 16], "must": [["15"]]},
+
+  {"id": "H01", "level": "hard", "question": "What is the total number of credits in Semester IV?", "expected": "20.5 credits", "pages": [26], "must": [["20.5"]]},
+  {"id": "H02", "level": "hard", "question": "Which two text books are prescribed for the Machine Learning course PC208?", "expected": "Kevin Murphy, Machine Learning: A Probabilistic Perspective; Jeeva Jose, Introduction to Machine Learning", "pages": [96], "must": [["murphy"], ["jeeva", "jose"]]},
+  {"id": "H03", "level": "hard", "question": "Which methods for handling uncertainty are covered in the Introduction to Artificial Intelligence course?", "expected": "Bayesian Networks, Dempster-Shafer theory, certainty factors, Fuzzy logic", "pages": [92], "must": [["bayesian"], ["dempster"], ["fuzzy"]]},
+  {"id": "H04", "level": "hard", "question": "How does the split between internal assessment and end semester exam differ between theory courses and practical courses?", "expected": "Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester.", "pages": [21, 20], "must": [["40"], ["60"], ["practical"]]},
+  {"id": "H05", "level": "hard", "question": "Which courses in Semester V carry 4.5 credits each?", "expected": "Introduction to IoT and Embedded Computing (PC303) and Applied AI (PC305)", "pages": [26, 18], "must": [["iot", "embedded", "pc303"], ["applied ai", "pc305"]]},
+  {"id": "H06", "level": "hard", "question": "What must an institute conduct during the winter break after the fifth semester, and for how long?", "expected": "A one-week workshop on professional / industry / entrepreneurial orientation", "pages": [20], "must": [["one-week", "one week", "1 week", "1-week"], ["workshop"]]},
+  {"id": "H07", "level": "hard", "question": "How many hours are recommended for the Universal Human Values I module of the Student Induction Programme?", "expected": "22 hours", "pages": [150], "must": [["22"]]},
+  {"id": "H08", "level": "hard", "question": "When is Summer Internship II taken up and how many weeks does it last?", "expected": "3 to 4 weeks, in the summer break between Semester VI and VII", "pages": [122], "must": [["3 to 4", "3-4", "three to four"], ["vi and vii", "6 and 7", "sixth and seventh", "vi & vii"]]},
+  {"id": "H09", "level": "hard", "question": "Professional Elective III must be at least one out of which subjects?", "expected": "Computer Vision and Image Processing, NLP, Speech Processing", "pages": [27, 121], "must": [["computer vision"], ["nlp", "natural language"], ["speech"]]},
+  {"id": "H10", "level": "hard", "question": "Who are the members of the committee for the model curriculum, and what are their designations?", "expected": "Prof. Rajat Moona, Director, IIT Bhilai; Prof. Uday B. Desai, Director, IIT Hyderabad", "pages": [9], "must": [["moona"], ["desai"], ["bhilai"], ["hyderabad"]]},
+
+  {"id": "U01", "level": "unanswerable", "question": "What minimum attendance percentage does a student need to avoid the FR grade?", "expected": "Not in the document (FR is mentioned, but no percentage is given)", "pages": [], "must": []},
+  {"id": "U02", "level": "unanswerable", "question": "What is the annual tuition fee recommended for this programme?", "expected": "Not in the document", "pages": [], "must": []},
+  {"id": "U03", "level": "unanswerable", "question": "What topics are covered in the Blockchain Technology elective?", "expected": "Not in the document (there is no blockchain course)", "pages": [], "must": []},
+  {"id": "U04", "level": "unanswerable", "question": "How many seats per institute does AICTE sanction for this programme?", "expected": "Not in the document", "pages": [], "must": []},
+  {"id": "U05", "level": "unanswerable", "question": "What minimum CGPA is required for the award of the degree?", "expected": "Not in the document (grades are defined, CGPA is not)", "pages": [], "must": []}
+]
