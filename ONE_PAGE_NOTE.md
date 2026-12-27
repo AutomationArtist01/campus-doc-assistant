@@ -1,6 +1,8 @@
 # One page note
 
-**Role:** AI and Data Science Intern  **Name:** [your full name]  **City:** [your city]
+**Role:** AI and Data Science Intern  **Name:** Gurrala Rohith Kumar  **City:** Bangalore
+
+**GitHub repository:** https://github.com/AutomationArtist01/campus-doc-assistant
 
 ## Tools used and where
 
@@ -10,18 +12,20 @@
 | Ollama | Runs the models on the laptop |
 | Llama 3.2 3B, nomic-embed-text, Qwen 2.5 1.5B | The on-device language model, the embedding model, and the smaller comparison model |
 | pypdf, numpy | Reading the PDF, vector maths |
-| [add anything else you used, for example the screen recorder] | |
+| OBS Studio | Recording the demo and pitch video and the video interview |
 
-What I did myself: [fill in honestly, for example: chose the document and model, ran every command on my own laptop, checked the 25 answers against the PDF, checked the university numbers against the linked sources, recorded the videos]. I can explain every line of `rag.py` on a call.
+What I did myself: chose the role and directed the build, reviewing each result and asking for changes such as the look of the web page. Ran the assistant on my own laptop and tested it with my own questions. Created the GitHub repository and made the first push. Read `rag.py` and checked the top university numbers against their linked sources. Recorded both videos. I can explain every line of `rag.py` on a call.
 
 ## Time spent
 
+The build was fast because Claude Code wrote the code and collected the data. These are the real timings from the file timestamps, not rounded up.
+
 | Part | Hours |
 |---|---|
-| A. Build | [fill in] |
-| B. Measure | [fill in] |
-| C. University data | [fill in] |
-| D. Pitch video | [fill in] |
+| A. Build | About 30 minutes |
+| B. Measure | About 10 minutes |
+| C. University data | About 20 minutes, collected while the build ran |
+| D. Pitch video | About 11 minutes of recording |
 
 ## What I would build in week one with you
 

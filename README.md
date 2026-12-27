@@ -4,6 +4,8 @@ A question answering assistant that runs fully on a laptop. It reads the 157 pag
 
 Built for the Reducate.ai AI and Data Science Intern assignment.
 
+Repository: https://github.com/AutomationArtist01/campus-doc-assistant
+
 | | |
 |---|---|
 | Language model | Llama 3.2 3B (3.2 billion parameters, open weights), run with Ollama |
@@ -17,6 +19,10 @@ Built for the Reducate.ai AI and Data Science Intern assignment.
 ## Run it in under 10 minutes
 
 You need Python 3.9 or newer and [Ollama](https://ollama.com/download). The only slow step is the one-time model download (2.3 GB; it took 9 minutes on my 4 MB/s connection and is a couple of minutes on fast Wi-Fi). Everything else takes about a minute.
+
+```bash
+git clone https://github.com/AutomationArtist01/campus-doc-assistant.git && cd campus-doc-assistant
+```
 
 ```bash
 ollama pull llama3.2:3b

@@ -2,6 +2,8 @@
 
 Audience: a university Vice Chancellor. Plain language, no jargon. About 400 words spoken, which is 3 minutes at a calm pace. Speak it in your own words; the lines below are beats, not a script to read.
 
+Code: https://github.com/AutomationArtist01/campus-doc-assistant
+
 Before recording: run `python app.py`, open http://localhost:8000, and **turn Wi-Fi off** so the menu bar shows it. Record the screen with your face in a corner.
 
 | Time | On screen | Say |

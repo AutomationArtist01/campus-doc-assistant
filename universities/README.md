@@ -2,6 +2,8 @@
 
 Sheet: [university_scores.csv](university_scores.csv). Raw data with a source link per value: [data.json](data.json). Scoring code: [score.py](score.py).
 
+Part of https://github.com/AutomationArtist01/campus-doc-assistant
+
 ## The question the score answers
 
 Not "which university is best". The top ranked private universities already have strong AI departments and need an outside partner least. The score asks: **which university has the most to gain from an AI enabled campus, and is most likely to buy one?**
