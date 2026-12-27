@@ -161,3 +161,4 @@ Temperature is 0 and the seed is fixed, so answers repeat on the same machine. T
 - Python libraries: pypdf, numpy. Nothing else.
 - AI tools used while building: see [ONE_PAGE_NOTE.md](ONE_PAGE_NOTE.md).
 # campus-doc-assistant
+# campus-doc-assistant
